@@ -1,0 +1,10 @@
+# ninja log v5
+7	1985	8176560991606951	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	ef08dc4852bf447c
+10	1991	8176560991682106	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	92a029a93c43383d
+2	2019	8176560991945821	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	8b13edcc2dc631e6
+24	2079	8176560992487018	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	f2553d5f37837534
+18	2382	8176560995477982	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	a63cec45baef2aaa
+5	2398	8176560995708195	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	63d0c7e919c4dffb
+14	2583	8176560997595053	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	4c95ba358e22f4c5
+0	2738	8176560999161752	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	89311d5a909daa4e
+2738	2811	8176560999866202	D:/Unity/Robot Defender/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4q2b3n2k/obj/arm64-v8a/libgame.so	4ada49d57784d32
