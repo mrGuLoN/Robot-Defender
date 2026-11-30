@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 06953d61e7918324190b9456b4c2217b
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 558ae7a453fd1194f95f665f5b1e5dea, type: 3}
+  lut:
+    title: '"Presetpro - Gold 200.jpg"'
+    type: 3D
+    size: 32
+    inputRangeMin: 0
+    inputRangeMax: 1
+    usesDomainMinMax: 1
+    domainMin: {x: 0, y: 0, z: 0}
+    domainMax: {x: 1, y: 1, z: 1}
+    data: []
+  size: 32
+  use3D: 1

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 558ae7a453fd1194f95f665f5b1e5dea
+AssetOrigin:
+  serializedVersion: 1
+  productId: 303094
+  packageName: LUT Importer
+  packageVersion: 1.0
+  assetPath: Assets/Plugins/NANDEEE_753/Editor/LutImporter/LutImporter.cs
+  uploadId: 722208

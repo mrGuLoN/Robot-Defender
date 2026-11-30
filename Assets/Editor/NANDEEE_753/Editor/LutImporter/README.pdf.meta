@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e9176f1ccbba91a45bae41d54ef6e9ec
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 303094
+  packageName: LUT Importer
+  packageVersion: 1.0
+  assetPath: Assets/Plugins/NANDEEE_753/Editor/LutImporter/README.pdf
+  uploadId: 722208

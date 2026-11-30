@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ff1773ce83a2230469f5d4c7f9da5180
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 303094
+  packageName: LUT Importer
+  packageVersion: 1.0
+  assetPath: Assets/Plugins/NANDEEE_753/Editor/LutImporter/LutImporter.asmdef
+  uploadId: 722208

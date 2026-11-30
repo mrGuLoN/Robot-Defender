@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: f66951f64ae74d0db3190bc5aec1444b
+timeCreated: 1731620710
+AssetOrigin:
+  serializedVersion: 1
+  productId: 303094
+  packageName: LUT Importer
+  packageVersion: 1.0
+  assetPath: Assets/Plugins/NANDEEE_753/Editor/LutImporter/CubeParser.cs
+  uploadId: 722208
