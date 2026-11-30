@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 811df1ece485a426abeacded96511324
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 259777
+  packageName: URP Toon Shader
+  packageVersion: 1.2.0
+  assetPath: Assets/Settings/LightingSettings.lighting
+  uploadId: 986824
